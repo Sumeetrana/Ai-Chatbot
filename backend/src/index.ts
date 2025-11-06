@@ -58,24 +58,3 @@ app.post("/chat", async (req: Request, res: Response) => {
 app.listen(8080, () => {
   console.log("Server is running....");
 });
-
-// async function main() {
-//   const anthropic = new Anthropic({
-//     apiKey: process.env.ANTHROPIC_API_KEY,
-//   });
-
-//   const msg = await anthropic.messages.stream({
-//     model: "claude-sonnet-4-5",
-//     max_tokens: 1000,
-//     messages: [
-//       {
-//         role: "user",
-//         content:
-//           "What should I search for to find the latest developments in renewable energy?",
-//       },
-//     ],
-//   });
-//   console.log(msg);
-// }
-
-// main().catch(console.error);
